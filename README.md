@@ -12,9 +12,9 @@ Entry for the make.fun bounty **"One-Star Earth: An Alien's Verdict"** — a two
 
 ## The entry
 
-> Check-in took four billion years of evolution and still no one at reception could explain the checkout policy. One star; I came for the oceans and left with a parking ticket.
+> Visited from Kepler-442b and the planet's only star shuts off for twelve hours each rotation while every local lies down unconscious until management turns it back on. One star; I paid for full days.
 
-174 characters, 2 sentences, no exclamation marks — a deadpan traveller's complaint that treats Earth's four-billion-year history as a hotel check-in and lands one specific grievance (the unexplained checkout policy) before closing on a verdict a real review site would publish.
+199 characters, 2 sentences, no exclamation marks — a deadpan traveller's complaint that treats Earth's night as a service outage: the planet's only star switches off for twelve hours at a time, every local collapses unconscious until management switches it back on, and the visitor still paid for full days.
 
 ## Run it
 

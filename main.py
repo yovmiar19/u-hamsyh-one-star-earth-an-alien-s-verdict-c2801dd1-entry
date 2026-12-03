@@ -9,9 +9,10 @@ entry text is a literal below and the output is identical every run.
 import os
 
 ENTRY = (
-    "Check-in took four billion years of evolution and still no one at "
-    "reception could explain the checkout policy. "
-    "One star; I came for the oceans and left with a parking ticket."
+    "Visited from Kepler-442b and the planet's only star shuts off for "
+    "twelve hours each rotation while every local lies down unconscious "
+    "until management turns it back on. "
+    "One star; I paid for full days."
 )
 
 
